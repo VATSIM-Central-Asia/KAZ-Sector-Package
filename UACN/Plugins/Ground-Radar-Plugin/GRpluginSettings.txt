@@ -3,6 +3,19 @@ Equip_ProMode=1
 System_GUI_Version=1
 
 System_AutoAssignDist=100
+System_AutoAssignDist=UACC,100
+System_AutoAssignDist=UACK,100
+System_AutoAssignDist=UACP,100
+System_AutoAssignDist=UAKB,100
+System_AutoAssignDist=UAKD,100
+System_AutoAssignDist=UAKK,100
+System_AutoAssignDist=UASP,100
+System_AutoAssignDist=UAUR,100
+System_AutoAssignDist=UAUU,100
+
+List_Stand=1,20,250
+List_Stand_Items=10
+List_Arrival_STAND=1
 
 System_SchengenArea=BI,EB,ED,EE,EF,EH,EK,EL,EN,EP,ES,ET,EV,EY,GC,LE,LF,LG,LH,LI,LJ,LK,LM,LO,LP,LS,LZ,LT,UA,UB,UD,LB,UM,UK,LR,LY,EG,UT
 
@@ -21,6 +34,7 @@ System_CBM=1
 System_ICM=1
 System_ECM=1
 System_OSM=1
+System_Alert_OSM_Label=OCCUPIED
 System_RIM=1
 System_RVM=1
 
@@ -79,8 +93,8 @@ GroundLabel_UseSelColor=1
 GroundLabel_Field_Transparency_Bg=255
 GroundLabel_Transparency_Bg=255
 GroundLabel_Transparency_Bd=255
-GroundLabel_Filter_NoState=1
-GroundLabel_Filter_Parked=1
+GroundLabel_Filter_NoState=0
+GroundLabel_Filter_Parked=0
 GroundLabel_Filter_OnFreq=0
 
 GroundLabel_FontSize=12
@@ -116,7 +130,7 @@ Label=GND:UNC:3:
 Label=TWR:ARR:0:ALRT,0,0:COMM,0,1 
 Label=TWR:ARR:1:CALLSIGN,0,0:ATYP,0,1
 Label=TWR:ARR:2:AFL+VS,0,1,20:GS,0,1
-Label=TWR:ARR:3:ARWY,0,0:RMK,0,1 
+Label=TWR:ARR:3:ARWY,0,0:STAND,0,1:RMK,0,1 
 
 Label=TWR:DEP:0:ALRT,0,0:COMM,0,1 
 Label=TWR:DEP:1:CALLSIGN,0,0:ATYP,0,1
@@ -149,7 +163,7 @@ Label_ATYP=0,1,0
 Label_DEP=0,0,0
 Label_DRWY=0,1,0
 Label_RMK=0,1,1
-Label_STAND=0,1,0
+Label_STAND=1,1,1,1
 Label_GS=1,0,1
 
 Window_APP_AltFilter=3500
