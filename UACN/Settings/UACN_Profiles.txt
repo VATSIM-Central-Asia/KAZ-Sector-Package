@@ -35,6 +35,10 @@ PROFILE:UACC_GND:20:3
 ATIS2:Astana Ground
 ATIS3:Set squawk Mode C before pushback
 ATIS4:Chart and scenery on vatrus.info
+PROFILE:UACC_DEL:20:2
+ATIS2:Astana Delivery
+ATIS3:Set squawk Mode C before pushback
+ATIS4:Chart and scenery on vatrus.info
 PROFILE:UAUU_TWR:50:4
 ATIS2:Kostanay Tower
 ATIS3:ATC service up to FL200
